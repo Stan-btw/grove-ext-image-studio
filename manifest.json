@@ -1,0 +1,83 @@
+{
+  "schema_version": 2,
+  "id": "image-studio",
+  "name": "Image Studio",
+  "description": "Local image generation studio (InvokeAI Studio + ComfyUI Node Workflow) connected to Canva and Mambo",
+  "version": "1.0.0",
+  "sdk_version": "^1.0.0",
+  "author": {
+    "name": "Stan",
+    "url": "https://github.com/Stan-btw"
+  },
+  "repository": "https://github.com/Stan-btw/grove-ext-image-studio",
+  "category": "creative",
+  "icon": {
+    "lucide": "Sparkles",
+    "sfSymbol": "sparkles",
+    "emoji": "🎨"
+  },
+  "runtime": "host-esm",
+  "entry": "dist/entry.js",
+  "style": "dist/style.css",
+  "keywords": [
+    "image",
+    "studio",
+    "ai",
+    "generation",
+    "comfy",
+    "workflow",
+    "flux",
+    "sdxl"
+  ],
+  "capabilities": [
+    "spawn_windows",
+    "dashboard_tab",
+    "register_agent_tools",
+    "read_files",
+    "write_files",
+    "storage"
+  ],
+  "dashboard": {
+    "section": "creative",
+    "label": "Image Studio",
+    "order": 20,
+    "embedded": true,
+    "popoutWindowId": "image-studio"
+  },
+  "launcher": {
+    "commands": [
+      {
+        "id": "open-image-studio",
+        "title": "Image Studio",
+        "subtitle": "Local AI image generation & node workflow",
+        "keywords": [
+          "image",
+          "studio",
+          "ai",
+          "generation",
+          "comfy",
+          "workflow"
+        ],
+        "icon": {
+          "emoji": "🎨"
+        },
+        "action": {
+          "type": "open_window",
+          "windowId": "image-studio"
+        }
+      }
+    ]
+  },
+  "windows": [
+    {
+      "id": "image-studio",
+      "label": "Image Studio",
+      "width": 1240,
+      "height": 820,
+      "singleInstance": true
+    }
+  ],
+  "backend": {
+    "type": "none"
+  }
+}
